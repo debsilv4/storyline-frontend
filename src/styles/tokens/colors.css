@@ -1,0 +1,44 @@
+:root {
+  --background: #FBEAFD;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+
+  --on-surface: #6C4053;
+  --on-surface-muted: #885670;
+  --outline: #D0ABCA;
+
+  --primary: #6C4053;
+  --primary-dark: #573243;
+
+  --secondary: #D0ABCA;
+  --secondary-dark: #885670;
+
+  --accent: #F6D6FB;
+
+  --success: #6F987D;
+  --warning: #C79A5B;
+  --danger: #B85C6B;
+
+  --text-heading: var(--on-surface);
+  --text-body: var(--on-surface);
+  --text-muted: var(--on-surface-muted);
+  --text-inverse: var(--surface-raised);
+
+  --text-link: var(--primary-dark);
+  --text-link-hover: var(--primary);
+
+  --surface-page: var(--background);
+  --surface-card: var(--surface);
+  --surface-sunken: var(--background);
+
+  --border-subtle: var(--outline);
+  --border-default: var(--outline);
+
+  --accent-primary: var(--primary);
+  --accent-primary-hover: var(--primary-dark);
+
+  --accent-secondary: var(--secondary);
+  --accent-secondary-hover: var(--secondary-dark);
+
+  --focus-ring: var(--primary);
+}

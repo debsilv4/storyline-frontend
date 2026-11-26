@@ -1,0 +1,35 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: var(--space-8, 4rem) var(--space-4, 1rem);
+    gap: 1.5rem;
+    width: 100%;
+}
+ 
+.title {
+    font-size: var(--font-size-2xl, 2rem);
+    font-weight: var(--weight-bold, 700);
+    color: var(--text-primary, #6C4053);
+    margin: 0;
+}
+ 
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.75rem;
+    background-color: var(--primary, #ca8a04); 
+    color: var(--on-primary, #ffffff);
+    border-radius: var(--radius-md, 9999px); 
+    font-weight: var(--weight-semibold, 600);
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+ 
+.button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
