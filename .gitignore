@@ -22,4 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Configuração local (cada pessoa tem a sua; o modelo é o .env.example)
 .env
