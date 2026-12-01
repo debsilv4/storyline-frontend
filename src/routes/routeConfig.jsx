@@ -8,6 +8,7 @@ import { LandingPage } from '../pages/LandingPage'
 import { LoginPage } from '../pages/LoginPage'
 import { NotFoundPage } from '../pages/NotFoundPage'
 import { RecuperarSenhaPage } from '../pages/RecuperarSenhaPage'
+import { RedefinirSenhaPage } from '../pages/RedefinirSenhaPage'
 import { About } from '../pages/About'
 import { TasksPage } from '../pages/TasksPage'
 import { RequireAuth } from './guards/RequireAuth'
@@ -21,6 +22,7 @@ const routeConfig = [
       { path: '/login', element: <LoginPage /> },
       { path: '/cadastro', element: <RegisterPage /> },
       { path: '/recuperar-senha', element: <RecuperarSenhaPage /> },
+      { path: '/redefinir-senha', element: <RedefinirSenhaPage /> },
       { path: '/about', element: <About /> },
       { path: '*', element: <NotFoundPage /> },
     ],
