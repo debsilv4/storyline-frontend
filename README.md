@@ -274,5 +274,4 @@ a:hover {
 
 *::-webkit-scrollbar-thumb:hover {
     background: var(--on-surface);
-}#   s t o r y l i n e - f r o n t e n d  
- 
+}#

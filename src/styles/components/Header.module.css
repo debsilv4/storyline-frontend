@@ -44,4 +44,4 @@
     font-weight: var(--weight-semibold);
     text-decoration:none;
 }
-.entrar:hover{border-color: var(--primary)};
+.entrar:hover{border-color: var(--primary)}
